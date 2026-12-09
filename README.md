@@ -24,13 +24,13 @@ Dieser Link zeigt immer auf die neueste Version. Alle Versionen und Release Note
 
 1. APK auf dem Handy herunterladen.
 2. Beim Öffnen fragt Android nach der Freigabe für Installationen aus dem Browser („Unbekannte Apps installieren") – einmal erlauben.
-3. Dataflow ULOD öffnen und dem geführten Setup folgen: anmelden (Google oder E-Mail), SMS- und Benachrichtigungs-Berechtigungen erteilen, **Premium-SMS-Zugriff** auf *Immer erlauben* setzen und die App von der Akku-Optimierung ausnehmen.
+3. Dataflow ULOD öffnen und dem geführten Setup folgen: anmelden (Google oder E-Mail), die angefragten Berechtigungen und Freigaben erteilen und die App von der Akku-Optimierung ausnehmen – das Setup führt dich durch jeden Schritt.
 
 Updates sind einfacher: Die App erkennt neue Versionen automatisch – eine neue APK über die alte installieren, alle Daten bleiben erhalten.
 
 ## Was die App macht
 
-Beim Lidl Connect Unlimited-Tarif („ULOD") bekommst du 1 GB volle Geschwindigkeit am Stück – ist es verbraucht, wirst du gedrosselt, bis das nächste Gigabyte gebucht ist. Dataflow ULOD übernimmt das für dich, mit drei Modi:
+Beim Lidl Connect Unlimited-Tarif („ULOD") ist zuerst ein Inklusivvolumen dabei (25, 50 oder 100 GB je nach Stufe); danach geht es in 1-GB-Stufen weiter – ist ein Gigabyte verbraucht, wirst du gedrosselt, bis das nächste gebucht ist. Dataflow ULOD übernimmt das für dich, mit drei Modi:
 
 - **SMS** – reagiert auf Lidls Status-SMS, sobald sie ankommt.
 - **DATA** – die App misst deinen Verbrauch selbst und bucht das nächste Gigabyte *kurz vor* der 1-GB-Grenze – der gedrosselte Moment passiert einfach nie (Lidls Status-SMS kommt oft Minuten zu spät – hier wird nicht gewartet).
@@ -40,7 +40,7 @@ Dazu: Live-Verbrauchsanzeige, Sofort-Nachbuchung per Tipp, vollständiges Aktivi
 
 ## Gut zu wissen (Ehrlichkeit zuerst)
 
-Automatisierte Nachbuchungen könnten laut Community-Berichten gegen die Lidl Connect AGB verstoßen – Nutzung auf eigene Verantwortung. ULOD bucht nur, was du auch manuell buchen dürftest, und verhält sich bewusst zurückhaltend: standardmäßig erst bei Lidls früher Warnung, nur ein Paket auf einmal, keine Massenaktionen.
+Die Lidl-Connect-Preisliste beschreibt die 1-GB-Nachbuchung als manuelle Buchung über App oder Web; automatische Nachbuchungen regeln die AGB nicht ausdrücklich. Ob sie davon gedeckt sind, ist nicht geklärt – Nutzung auf eigene Verantwortung. ULOD bucht nur, was du auch manuell buchen dürftest, und verhält sich bewusst zurückhaltend: standardmäßig erst bei Lidls früher Warnung, nur ein Paket auf einmal, keine Massenaktionen.
 
 ## Voraussetzungen
 
@@ -53,7 +53,7 @@ Automatisierte Nachbuchungen könnten laut Community-Berichten gegen die Lidl Co
 | Berechtigung | Wofür die App sie braucht |
 | --- | --- |
 | SMS empfangen/lesen | Um Lidls Status-SMS („dein 1 GB ist verbraucht") und Buchungsbestätigungen zu sehen |
-| SMS senden | Nachbuchungen laufen bei Lidl Connect über den SMS-Kanal – so erledigt die App ihre Arbeit für dich |
+| SMS senden | Damit die App die Nachbuchung für dich auslösen kann |
 | Benachrichtigungen | Buchungsbestätigungen, Fehlermeldungen und der Überwachungsstatus |
 | Hintergrundausführung | Der Datenzähler läuft als Foreground-Service, damit auch bei geschlossener App nachgebucht wird |
 
@@ -61,7 +61,7 @@ Nachrichteninhalte bleiben **auf deinem Gerät** und werden niemals hochgeladen.
 
 ## Warum nicht im Play Store?
 
-Googles Play-Richtlinien erlauben die Art von SMS-Automatisierung nicht, auf der diese App aufbaut – unabhängig vom Zweck. Der Direkt-Download aus diesem Repository ist der offizielle und einzige Kanal. Wenn du diese APK woanders gefunden hast: nicht installieren.
+Google gewährt die nötigen SMS-Berechtigungen im Play Store nur Standard-SMS-Apps – unabhängig vom Zweck. Der Direkt-Download aus diesem Repository ist der offizielle und einzige Kanal. Wenn du diese APK woanders gefunden hast: nicht installieren.
 
 ### Download prüfen (optional, aber klug)
 
@@ -86,14 +86,14 @@ I'm the developer and ULOD has replaced my home internet for over six months. Si
 
 **[⬇ Download the latest APK](https://github.com/Bashar101Kh/dataflow-ulod-releases/releases/latest/download/dataflow-ulod.apk)** · [Website](https://dataflow-ulod-auto-refill.lovable.app) · [Instagram](https://www.instagram.com/dataflow.ulod/)
 
-**How it works:** Lidl Connect Unlimited gives you 1 GB of full-speed data at a time. ULOD books the next gigabyte for you — in DATA mode even *just before* the 1 GB cliff, so the throttled moment never happens. Three trigger modes (SMS / DATA / BOTH), live usage gauge, activity log, statistics.
+**How it works:** After your included allowance (25, 50 or 100 GB depending on tier), Lidl Connect Unlimited continues in 1 GB steps. ULOD books the next gigabyte for you — in DATA mode even *just before* the 1 GB cliff, so the throttled moment never happens. Three trigger modes (SMS / DATA / BOTH), live usage gauge, activity log, statistics.
 
-**Good to know:** according to community reports, automated refills could violate the Lidl Connect terms — use at your own risk. ULOD is deliberately restrained: by default it only refills at Lidl's early warning, one package at a time, no bulk actions.
+**Good to know:** Lidl Connect's price list describes the 1 GB top-up as a manual booking via app or web; its terms don't explicitly address automated top-ups. Whether they're covered is unclear – use at your own risk. ULOD is deliberately restrained: by default it only refills at Lidl's early warning, one package at a time, no bulk actions.
 
 **Privacy:** message contents stay on your phone and are never uploaded. What the app sends to our backend is listed in the [privacy policy](https://dataflow-ulod-auto-refill.lovable.app/datenschutz).
 
-**Requirements:** Android 7.0+, a Lidl Connect Unlimited tariff on an active SIM. Free during the public beta. Not on the Play Store because Google's policies don't allow this kind of SMS automation — this repository is the official and only channel. Every release includes the APK's SHA-256 checksum.
+**Requirements:** Android 7.0+, a Lidl Connect Unlimited tariff on an active SIM. Free during the public beta. Not on the Play Store because Google only grants the needed SMS permissions to default SMS apps — this repository is the official and only channel. Every release includes the APK's SHA-256 checksum.
 
 ---
 
-*Dataflow ULOD ist ein unabhängiges Projekt und steht in keiner Verbindung zu Lidl, Lidl Connect oder der Schwarz Gruppe. „Lidl Connect" ist eine Marke ihres jeweiligen Inhabers. / Dataflow ULOD is an independent project, not affiliated with, endorsed by, or connected to Lidl, Lidl Connect, or Schwarz Gruppe.*
+*Dataflow ULOD ist ein unabhängiges Projekt und steht in keiner Verbindung zu Lidl, Lidl Connect, der Vodafone GmbH oder der Schwarz Gruppe. „Lidl Connect" ist eine Marke ihres jeweiligen Inhabers. / Dataflow ULOD is an independent project, not affiliated with, endorsed by, or connected to Lidl, Lidl Connect, Vodafone GmbH, or Schwarz Gruppe.*
