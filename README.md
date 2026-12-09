@@ -57,7 +57,7 @@ Automatisierte Nachbuchungen könnten laut Community-Berichten gegen die Lidl Co
 | Benachrichtigungen | Buchungsbestätigungen, Fehlermeldungen und der Überwachungsstatus |
 | Hintergrundausführung | Der Datenzähler läuft als Foreground-Service, damit auch bei geschlossener App nachgebucht wird |
 
-Alles rund um SMS bleibt **auf deinem Gerät**. Nachrichteninhalte werden niemals hochgeladen; nur dein Konto-Login und der Plan-Status kommunizieren mit unserem Backend.
+Nachrichteninhalte bleiben **auf deinem Gerät** und werden niemals hochgeladen. Was die App an unser Backend sendet, steht in der [Datenschutzerklärung](https://dataflow-ulod-auto-refill.lovable.app/datenschutz).
 
 ## Warum nicht im Play Store?
 
@@ -90,7 +90,7 @@ I'm the developer and ULOD has replaced my home internet for over six months. Si
 
 **Good to know:** according to community reports, automated refills could violate the Lidl Connect terms — use at your own risk. ULOD is deliberately restrained: by default it only refills at Lidl's early warning, one package at a time, no bulk actions.
 
-**Privacy:** everything SMS-related stays on your phone. Message contents are never uploaded; only your account sign-in and plan status talk to our backend.
+**Privacy:** message contents stay on your phone and are never uploaded. What the app sends to our backend is listed in the [privacy policy](https://dataflow-ulod-auto-refill.lovable.app/datenschutz).
 
 **Requirements:** Android 7.0+, a Lidl Connect Unlimited tariff on an active SIM. Free during the public beta. Not on the Play Store because Google's policies don't allow this kind of SMS automation — this repository is the official and only channel. Every release includes the APK's SHA-256 checksum.
 
